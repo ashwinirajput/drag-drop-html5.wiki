@@ -20,4 +20,4 @@ onDragOver
 ### Draggable List Header
 You can change simple header column as per your need
 ### Draggable List Row
-You can change simple header column as per your need  
+You can change simple header column as per your need
